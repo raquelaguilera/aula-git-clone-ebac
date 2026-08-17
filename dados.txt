@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Raquel Moura Aguilera
+-Profissão: Analista de testes
+-Cidade: Nova Friburgo
+-O que faz nas horas vaga: pedalo, trilhas e canto no banheiro
+-Feedback sobre o curso Qualidade de Software: Estou conseguindo acompanhar muito bem
+-Feedback sobre a plataforma de estudo da EBAC: De modo geral tudo indo muito bem, porém tenho ressalvas nas questões de acessibilidade principalmente para as questões de tamanho de fonte e contraste quando precisa assistir aula no dispositivo remoto
 
 Obrigado!!!
 
